@@ -1,7 +1,8 @@
 # Final CG
 
 All textures used were either from here or already on my computer downloaded from a third party noise generator
-https://3dtextures.me/
+https://3dtextures.me/ 
+https://noisegen.bubblebirdstudio.com/
 
 **Water Shader**
 
